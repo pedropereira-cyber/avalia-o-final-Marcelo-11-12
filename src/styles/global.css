@@ -429,7 +429,11 @@ textarea:focus-visible {
 }
 
 .tabela__acoes {
-  display: flex;
+  text-align: right;
+}
+
+.tabela__botoes {
+  display: inline-flex;
   gap: 0.4rem;
   justify-content: flex-end;
   flex-wrap: wrap;
@@ -763,7 +767,12 @@ textarea:focus-visible {
     padding-top: 0.8rem !important;
   }
 
-  .tabela__acoes .botao {
+  .tabela__botoes {
+    display: flex;
+    width: 100%;
+  }
+
+  .tabela__botoes .botao {
     flex: 1;
   }
 }

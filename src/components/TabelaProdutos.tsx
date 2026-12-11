@@ -39,28 +39,30 @@ export function TabelaProdutos({ produtos, onExcluir }: TabelaProdutosProps) {
                 <code>{produto.sku}</code>
               </td>
               <td className="tabela__acoes">
-                <Link
-                  to={`/produtos/${produto.id}`}
-                  className="botao botao--pequeno botao--secundario"
-                  aria-label={`Visualizar ${produto.nome}`}
-                >
-                  Visualizar
-                </Link>
-                <Link
-                  to={`/produtos/${produto.id}/editar`}
-                  className="botao botao--pequeno botao--secundario"
-                  aria-label={`Editar ${produto.nome}`}
-                >
-                  Editar
-                </Link>
-                <button
-                  type="button"
-                  className="botao botao--pequeno botao--perigo"
-                  onClick={() => onExcluir(produto)}
-                  aria-label={`Excluir ${produto.nome}`}
-                >
-                  Excluir
-                </button>
+                <div className="tabela__botoes">
+                  <Link
+                    to={`/produtos/${produto.id}`}
+                    className="botao botao--pequeno botao--secundario"
+                    aria-label={`Visualizar ${produto.nome}`}
+                  >
+                    Visualizar
+                  </Link>
+                  <Link
+                    to={`/produtos/${produto.id}/editar`}
+                    className="botao botao--pequeno botao--secundario"
+                    aria-label={`Editar ${produto.nome}`}
+                  >
+                    Editar
+                  </Link>
+                  <button
+                    type="button"
+                    className="botao botao--pequeno botao--perigo"
+                    onClick={() => onExcluir(produto)}
+                    aria-label={`Excluir ${produto.nome}`}
+                  >
+                    Excluir
+                  </button>
+                </div>
               </td>
             </tr>
           ))}

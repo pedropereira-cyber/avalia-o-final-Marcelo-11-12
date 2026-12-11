@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "SPA de gerenciamento de produtos e estoque com React, TypeScript e JSON Server",
+  "description": "Sistema de estoque de autopeças com React, TypeScript e JSON Server",
   "scripts": {
     "dev": "vite",
     "api": "json-server db.json --port 3001",
