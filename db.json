@@ -1,0 +1,94 @@
+{
+  "produtos": [
+    {
+      "id": "1",
+      "nome": "Pastilha de Freio Dianteira",
+      "descricao": "Jogo com 4 pastilhas de freio em cerâmica para eixo dianteiro.",
+      "categoria": "Freios",
+      "preco": 129.9,
+      "quantidade": 18,
+      "sku": "FRE-001",
+      "dataCadastro": "2026-12-01"
+    },
+    {
+      "id": "2",
+      "nome": "Disco de Freio Ventilado",
+      "descricao": "Disco de freio ventilado dianteiro, vendido por unidade.",
+      "categoria": "Freios",
+      "preco": 219.0,
+      "quantidade": 4,
+      "sku": "FRE-002",
+      "dataCadastro": "2026-12-01"
+    },
+    {
+      "id": "3",
+      "nome": "Filtro de Óleo",
+      "descricao": "Filtro de óleo do motor para carros 1.0 a 2.0 flex.",
+      "categoria": "Filtros",
+      "preco": 34.9,
+      "quantidade": 40,
+      "sku": "FIL-003",
+      "dataCadastro": "2026-12-02"
+    },
+    {
+      "id": "4",
+      "nome": "Filtro de Ar do Motor",
+      "descricao": "Elemento filtrante de papel para a admissão de ar do motor.",
+      "categoria": "Filtros",
+      "preco": 42.5,
+      "quantidade": 2,
+      "sku": "FIL-004",
+      "dataCadastro": "2026-12-02"
+    },
+    {
+      "id": "5",
+      "nome": "Amortecedor Traseiro",
+      "descricao": "Amortecedor traseiro a gás, lado direito ou esquerdo.",
+      "categoria": "Suspensão",
+      "preco": 289.9,
+      "quantidade": 8,
+      "sku": "SUS-005",
+      "dataCadastro": "2026-12-03"
+    },
+    {
+      "id": "6",
+      "nome": "Vela de Ignição",
+      "descricao": "Vela de ignição com eletrodo de níquel, vendida por unidade.",
+      "categoria": "Motor",
+      "preco": 27.9,
+      "quantidade": 60,
+      "sku": "MOT-006",
+      "dataCadastro": "2026-12-04"
+    },
+    {
+      "id": "7",
+      "nome": "Correia Dentada",
+      "descricao": "Correia de sincronismo do motor com 137 dentes.",
+      "categoria": "Motor",
+      "preco": 98.0,
+      "quantidade": 0,
+      "sku": "MOT-007",
+      "dataCadastro": "2026-12-04"
+    },
+    {
+      "id": "8",
+      "nome": "Bateria 60Ah",
+      "descricao": "Bateria automotiva selada de 60Ah, livre de manutenção.",
+      "categoria": "Elétrica",
+      "preco": 459.0,
+      "quantidade": 6,
+      "sku": "ELE-008",
+      "dataCadastro": "2026-12-05"
+    },
+    {
+      "id": "9",
+      "nome": "Lâmpada de Farol H4",
+      "descricao": "Lâmpada halógena H4 de 60/55W para farol alto e baixo.",
+      "categoria": "Iluminação",
+      "preco": 24.9,
+      "quantidade": 3,
+      "sku": "ILU-009",
+      "dataCadastro": "2026-12-06"
+    }
+  ]
+}
